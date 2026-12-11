@@ -17,4 +17,4 @@ jobs:
           build-mode: none
           queries: security-extended
       - name: Analyze Java code
-        uses: github/codeql-action/analyze@v
+        uses: github/codeql-action/analyze@v4
